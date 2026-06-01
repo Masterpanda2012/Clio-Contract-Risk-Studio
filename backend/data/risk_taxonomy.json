@@ -1,0 +1,39 @@
+{
+  "high_signals": [
+    {"pattern": "unlimited liability", "label": "Unlimited liability exposure"},
+    {"pattern": "without limitation", "label": "Broad liability carve-out language"},
+    {"pattern": "sole discretion", "label": "One-sided discretion"},
+    {"pattern": "automatically renew", "label": "Auto-renewal trap"},
+    {"pattern": "auto-renew", "label": "Auto-renewal trap"},
+    {"pattern": "assign all intellectual property", "label": "Broad IP assignment"},
+    {"pattern": "work made for hire", "label": "Work-for-hire / IP grab"},
+    {"pattern": "indemnify and hold harmless", "label": "Broad indemnity"},
+    {"pattern": "consequential damages", "label": "Consequential damages clause"},
+    {"pattern": "liquidated damages", "label": "Liquidated damages"},
+    {"pattern": "exclusive jurisdiction", "label": "Locked forum selection"},
+    {"pattern": "non-compete", "label": "Restrictive covenant"},
+    {"pattern": "perpetual", "label": "Perpetual obligation"},
+    {"pattern": "irrevocable", "label": "Irrevocable grant or license"}
+  ],
+  "medium_signals": [
+    {"pattern": "30 days written notice", "label": "Notice period — verify symmetry"},
+    {"pattern": "net 60", "label": "Extended payment terms"},
+    {"pattern": "net 90", "label": "Extended payment terms"},
+    {"pattern": "audit rights", "label": "Audit / inspection rights"},
+    {"pattern": "change of control", "label": "Change-of-control trigger"},
+    {"pattern": "most favored", "label": "MFN pricing language"},
+    {"pattern": "arbitration", "label": "Mandatory arbitration"},
+    {"pattern": "class action", "label": "Class action waiver"}
+  ],
+  "clause_heading_patterns": [
+    {"regex": "(?i)^\\s*(\\d+\\.?\\s+)?(limitation of liability|liability)\\s*$", "type": "liability"},
+    {"regex": "(?i)^\\s*(\\d+\\.?\\s+)?(indemnif)", "type": "indemnification"},
+    {"regex": "(?i)^\\s*(\\d+\\.?\\s+)?(intellectual property|ip ownership)", "type": "ip"},
+    {"regex": "(?i)^\\s*(\\d+\\.?\\s+)?(termination|term and termination)", "type": "termination"},
+    {"regex": "(?i)^\\s*(\\d+\\.?\\s+)?(confidential)", "type": "confidentiality"},
+    {"regex": "(?i)^\\s*(\\d+\\.?\\s+)?(payment|fees|compensation)", "type": "payment"},
+    {"regex": "(?i)^\\s*(\\d+\\.?\\s+)?(dispute|governing law|jurisdiction)", "type": "dispute"},
+    {"regex": "(?i)^\\s*(\\d+\\.?\\s+)?(parties|recitals|background)", "type": "parties"},
+    {"regex": "(?i)^\\s*(\\d+\\.?\\s+)?(term|duration)", "type": "term"}
+  ]
+}
